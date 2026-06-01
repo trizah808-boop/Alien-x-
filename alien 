@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Unknown Signal Detected</title>
+  <style>
+    body {
+      background: black;
+      color: #00ff99;
+      font-family: monospace;
+      text-align: center;
+      margin-top: 120px;
+    }
+
+    #text {
+      font-size: 22px;
+    }
+
+    #final {
+      display: none;
+      margin-top: 40px;
+      font-size: 24px;
+      color: #ff4d4d;
+      padding: 20px;
+    }
+
+    button {
+      padding: 12px 20px;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<div id="text">
+  🔍 Scanning environment...<br><br>
+  Detecting unknown presence...<br><br>
+  Signal source: CLASSIFIED<br><br>
+  Initiating alien translation protocol...
+</div>
+
+<div id="final">
+  👽 ALERT 👽<br><br>
+
+  Alien X has finished analysis of your planet-level behavior...<br><br>
+
+  Observation result: "Highly unpredictable human specimen detected" 😐<br><br>
+
+  Final decision loading...<br><br>
+
+  <b>
+  Alien X agrees for you to be the test human for his psycho capabilities 👽🧠
+  </b><br><br>
+
+  <button onclick="alert('You have been officially recruited 😭👽')">
+    Accept fate
+  </button>
+</div>
+
+<script>
+setTimeout(() => {
+  document.getElementById("text").style.display = "none";
+  document.getElementById("final").style.display = "block";
+}, 5000);
+</script>
+
+</body>
+</html>
